@@ -7,15 +7,17 @@ This is the wiki for ReviloLib
     Clears the terminal
 
 ### userInputMenu
+```python
     Args:
-        menyOptions (List): A list containing all of the available option to choose in the menu.
-        menyName (str, optional): The name of the menu. Defaults to "".
-        wrapAround (bool, optional): Dictates if you can "wrap around" the menu. ex last item to first or vise versa. Defaults to False.
-        returnInt (bool, optional): Dictates if to return the index of the selected meny Items instead of string. Defaults to False.
-        clearOnExit (bool, optional): Clear the menu on exit. Defaults to True.
+        menyOptions(List) # A list containing all of the available option to choose in the menu.
+        menyName(Str)     optional # The name of the menu. Defaults to "".
+        wrapAround(Bool)  optional # Dictates if you can "wrap around" the menu. ex last item to first or vise versa. Defaults to False.
+        returnInt(Bool)   optional # Dictates if to return the index of the selected meny Items instead of string. Defaults to False.
+        clearOnExit(Bool) optional # Clear the menu on exit. Defaults to True.
 
     Returns:
-        String or Integer: Defaulty returns the string of selected item. Returns a Integer if returnInt is true.
+        String or Integer # Returns the string of selected item unless returnInt is true then it returns a Integer depending on the selected item.
+```
 
 ### userInput
     Args:
