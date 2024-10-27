@@ -1,6 +1,3 @@
-# ReviloLib Wiki
-This is the wiki for ReviloLib
-
 ## CLI Functions
 
 ### cls
